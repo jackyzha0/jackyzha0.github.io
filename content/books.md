@@ -40,9 +40,9 @@ A (mostly) up-to-date list of books I at some point, have wanted to read, am rea
 ## Past
 
 ### 2026
-- **Just Kids** by Patti Smith
+- **[[thoughts/Just Kids|Just Kids]]** by Patti Smith
 - **[[thoughts/Pilgrim at Tinker Creek|Pilgrim at Tinker Creek]]** by Annie Dillard
-- **seeing is forgetting the name of the thing one sees** by Lawrence Weschler
+- **[[thoughts/Seeing is forgetting the name of the thing one sees|Seeing is forgetting the name of the thing one sees]]** by Lawrence Weschler
 - **The Expert of Subtle Revisions** by Kirsten Menger-Anderson
 - **The Typing Lady** by Ruth Ozeki
 

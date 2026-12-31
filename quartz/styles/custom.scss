@@ -611,3 +611,21 @@ pre > code mark[data-chars-id] {
     color: var(--gray);
   }
 }
+
+// speakers in a dialogue post (see the Dialogue transformer), as shades of the body color:
+// the narrator a step stronger, the other voice a brighter blue, narration left as is
+article p.dialogue {
+  --voice: #3b69ad;
+
+  [saved-theme="dark"] & {
+    --voice: var(--secondary);
+  }
+
+  &.dialogue-self {
+    color: var(--dark);
+  }
+
+  &.dialogue-voice {
+    color: var(--voice);
+  }
+}

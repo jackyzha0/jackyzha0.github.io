@@ -14,7 +14,7 @@ draft: true
 		- [[thoughts/Tomorrow, and Tomorrow, and Tomorrow|Tomorrow, and Tomorrow, and Tomorrow]]
 	- see also:
 		- good will hunting
-			- Chuckie's confrontation with Will: "You're sitting on a winning lottery ticket and you're too chicken to cash it in"
+			- Chuckie's confrontation with Will
 				- Chuckie: Look, you got somethin' that none of us —
 				- Will: Oh, come on! Why is it always this, I mean, "I fuckin' owe it to myself to do this or that?" What if I don't want to?
 				- Chuckie: No. No, no, no. No, fuck you. You don't owe it to yourself. You owe it to me. 'Cause tomorrow I'm gonna wake up and I'll be 50. And I'll still be doing this shit. And that's all right, that's fine. I mean, you're sittin' on a winning lottery ticket and you're too much of a pussy to cash it in. And that's bullshit. 'Cause I'd do anything to fuckin' have what you got. So would any of these fuckin' guys. It'd be an insult to us if you're still here in 20 years. Hanging around here is a fuckin' waste of your time.
@@ -27,18 +27,6 @@ draft: true
 			- when you are the only person who can do something, do you have a responsibility to do it?
 			- Shinji must ultimately decide whether life's pain is worth experiencing for the possibility of connection and meaning.
 				- The Human Instrumentality Project offers an escape from individual suffering by dissolving all boundaries between people - essentially eliminating the self and the pain that comes with it.
-		- 3 idiots
-			- when is it worth leaving/enduring suboptimal conditions
-				- with farhan, parents that believe in traditional success over happiness
-					- no amount of effort or mindset shift makes engineering his calling -- he eventually confronts his father on doing the less successful but happier thing
-						- tk: what will he do if the 'happier thing' becomes hard?
-						- plays on relies on father being eventually rational and understanding of his child's happiness rather than his own
-				- with raju, severe financial struggles and being the sole provider for the family
-					- his mindset is one rooted in fear
-					- tk: how does this work if things dont work out? what if the fear is valid?
-				- joy and the principals son are the examples of how 'life is a race' can kill in a system with no flexibility
-				- "all is well" not as denial but giving the heart the courage to act
-					- change what you can (your relationship to the work, your fear, the rigidity around you), leave what you can't (a path that was never yours)
 	- see also: [[thoughts/Buddhist Economics|Buddhist Economics]]
 - how much great work has gone undeveloped because we didnt push someone hard enough?
 	- fletcher in the movie implies that we lose a lot because of this
@@ -51,11 +39,10 @@ draft: true
 			- TK
 	- can truly great work be done while fueled by desire to prove oneself?
 		- yes but its not sustainable
-		- 
 		- TK
 	- i’ve had the unfortunate pleasure of having a fletcher-like personality in my own life
 		- how has this shaped me as a person?
-		- 
+		- TK
 - can obsession ever be healthy?
 	- seasonality re: robin sloan
 - being Serious (tm) is good actually
@@ -83,17 +70,5 @@ draft: true
 - 'dont want to do it because you told me to' effect
 	- "My theory of _real_ is that a creative work is real if it has a good reason to exist. If its creator can look themselves in the eye and say with full honesty that they _know_ why they’re making it, and that they _like_ why they’re making it."
 	- https://letterstomyfriends.substack.com/p/on-doing-real-work
-
-## what do i want to do with my life
-- i like understanding the systems i like working with
-- i like when i can translate things clearly from the abstract into concrete reality
-	- understanding helps immensely with this
-- is it hard / painful?
-	- yes and frustrating
-	- but the process is fun
-- how much company do i like?
-	- actually most of my hobbies are pretty solitary and i like being locked in for a lot of them
-
-
 
 https://www.virginiavalian.org/publications/work

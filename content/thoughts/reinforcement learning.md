@@ -32,7 +32,7 @@ A post-training technique to tweak the model parameters by maximizing reward rel
 
 ## Policy gradient (REINFORCE)
 
-- $\nabla_\theta J = \mathbb{E}[\nabla_\theta \log \pi_\theta(a \mid s) \, A(s, a)]$. Raise the log-probability of actions that did better than baseline, lower it for the ones that did worse.
+- $\nabla_\theta J = \mathbb{E_\tau \sim \pi_\theta}[\nabla_\theta \log \pi_\theta(a \mid s) \, A(s, a)]$. Raise the log-probability of actions that did better than baseline, lower it for the ones that did worse.
 	- Very high variance on its own, so most of what follows is variance reduction and stability machinery bolted on top.
 
 ## PPO

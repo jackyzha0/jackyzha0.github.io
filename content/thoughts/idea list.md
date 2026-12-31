@@ -111,7 +111,6 @@ tags:
 ## Writing
 
 - Short stories/speculative fiction
-    - [[thoughts/CID|CID]] as the library of babel
     - Interplanetary communication / state machine
     - Packet switched electricity
     - saving sun for later (make something we take for granted extremely scarce)

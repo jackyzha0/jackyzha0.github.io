@@ -7,10 +7,7 @@ const recentNotes = [
     title: "Selected Writing",
     limit: 4,
     filter: (f) =>
-      f.slug!.startsWith("posts/") &&
-      f.slug! !== "posts/index" &&
-      !f.frontmatter?.noindex &&
-      !(f.frontmatter?.tags ?? []).includes("personal"),
+      f.slug!.startsWith("posts/") && f.slug! !== "posts/index" && !f.frontmatter?.noindex,
     linkToMore: "posts/" as SimpleSlug,
   }),
   Component.RecentNotes({
@@ -57,6 +54,7 @@ export const defaultContentPageLayout: PageLayout = {
     }),
     Component.DesktopOnly(Component.TableOfContents()),
     Component.Backlinks(),
+    Component.PhotoRiver(),
   ],
 }
 

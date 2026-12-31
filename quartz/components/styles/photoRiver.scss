@@ -1,0 +1,45 @@
+// Bands are created by photoRiver.inline and sit between blocks of the article.
+.river-band {
+  position: relative;
+  margin-block: 3.5rem;
+  overflow-x: clip;
+  cursor: grab;
+  touch-action: pan-y; // sideways swipes drag the river, vertical ones scroll the page
+  user-select: none;
+  -webkit-user-select: none;
+
+  &.held {
+    cursor: grabbing;
+  }
+
+  & > img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: auto;
+    height: auto;
+    margin: 0;
+    border-radius: 2px;
+    opacity: 0;
+    transition: opacity 0.6s ease;
+    content-visibility: visible;
+    will-change: transform, filter;
+
+    &.loaded {
+      opacity: 1;
+    }
+  }
+
+  @media print {
+    display: none;
+  }
+}
+
+// the empty parts of the sidebars lie on top of the rivers, so let drags through
+body:has(.river-band) .sidebar {
+  pointer-events: none;
+
+  & > * {
+    pointer-events: auto;
+  }
+}

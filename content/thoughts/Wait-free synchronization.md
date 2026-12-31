@@ -46,6 +46,7 @@ A wait-free implementation of a shared object lets every process finish any oper
 | Write `x = 1` | Write `y = 1` | P, then Q                | Q, then P                | Same state             |
 | Write `x = 1` | Write `x = 2` | P, then Q                | Q, P never moved         | Q's write erased P's   |
 
+
 - Q takes the same steps from both worlds and decides the same value, which is wrong in one
 	- Rows 1 and 3: Q running alone from the 1-valent world must decide 1, so it decides 1 in the 0-valent world too. P never moving is allowed because Q can't wait for P
 	- Row 2: the two worlds are the same state, so it would have to be both 0-valent and 1-valent
